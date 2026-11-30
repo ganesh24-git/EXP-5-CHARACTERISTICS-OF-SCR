@@ -41,30 +41,23 @@ Reference characteristic curve from the supplied lab record.
 8. Plot the forward and reverse characteristics using the tabulated values and determine the SCR forward resistance from the graph.
 9. Repeat the procedure for another suitable gate current (for example, IG = 1.2 mA) and verify the characteristics.
 8. OBSERVATION / TABULATION
+9. <img width="874" height="172" alt="image" src="https://github.com/user-attachments/assets/a268acd9-b510-4dd0-96ff-3030ccb56737" />
+
 Gate current, IG: 0.7 mA
 VAK (V)	IAK (mA)
 	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-	
-9. CALCULATIONS / GRAPH
-Forward breakover voltage, VBO = 11.5 V (from the recorded observation).
-Holding voltage, VH ≈ 0.72 V (from the recorded observation).
-Holding current, IH ≈ 12.4 mA (as recorded in the supplied observation/result).
-Forward resistance, RF = ΔVAK / ΔIAK, to be obtained from the slope of the appropriate portion of the plotted characteristic.
-10. RESULT
-The V-I characteristics of the SCR have been studied and plotted.
-Forward breakover voltage, VBO = 11.5 V.
-Holding voltage, VH = 0.72 V.
-Holding current, IH = 12.4 mA.
+graph
+<img width="933" height="193" alt="image" src="https://github.com/user-attachments/assets/193e3d1c-4264-4592-81fd-15c115617991" />
 
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
